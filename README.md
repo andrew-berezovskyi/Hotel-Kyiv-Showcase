@@ -28,7 +28,7 @@ This is a presentation demo. Hotel and payment copy is illustrative. The reposit
 
 ## Related project
 
-The separate [Hotel Kyiv portal](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software) uses Astro and provides an inquiry form and a Windows installer download. It has its own codebase and deployment configuration.
+The separate [Hotel Kyiv portal](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Portal) uses Astro and provides an inquiry form and a Windows installer download. It has its own codebase and deployment configuration.
 
 ## License
 
